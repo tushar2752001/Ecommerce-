@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.productInformation{
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.cart{
+  border: 2px solid black;
+  width: 20px;
+  width: 200px;
+  border-radius: 10px;
+  background-color: yellow;
+  font-size: bold;
+}
